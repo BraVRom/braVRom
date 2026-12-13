@@ -40,7 +40,8 @@ Interested in understanding how systems work, how they fail and how to make them
 - Systems administration and infrastructure.
 - Independent development and automation.
 - Self-hosting, homelabs and Raspberry Pi.
-- Gaming, modding, design and homebrew.
+- Graphic design and video editing.
+- Gaming, modding and homebrew.
 
 **Build. Break. Understand. Repeat.**
 
@@ -66,7 +67,15 @@ Interested in understanding how systems work, how they fail and how to make them
 A collection of personal projects, software, experiments
 and solutions to everyday problems.
 
-<!-- Add your projects here -->
+- 🛒 [**Papas o Hipoteca**](https://github.com/BraVRom/papas-o-hipoteca) · Open food price observatory for the Canary Islands.
+- 🛡️ [**ScouterNmap**](https://github.com/BraVRom/ScouterNmap) · Automated network scanning and HTML security reporting.
+- 🎮 [**CubeGM ROM Manager**](https://github.com/BraVRom/CubeGM-ROM-Manager) · ROM library manager for CubeGM-based handheld consoles.
+- ⏱️ [**YAFAR**](https://github.com/BraVRom/Yafar-afk) · Lightweight Fortnite AFK reminder for Windows.
+- 🌐 [**AutoDynv6**](https://github.com/BraVRom/AutoDynv6) · Automated dynamic DNS updates for Linux.
+- 🔐 [**CypherDecoder**](https://github.com/BraVRom/CypherDecoder) · Cryptography decoding toolkit built with Python and Bash.
+- 🏝️ [**Pica Código, Pibe**](https://github.com/BraVRom/PicaCodigoPibe) · A Canarian twist on developer humor.
+
+<!-- Add new projects here when they become public. -->
 
 <p align="center">
   <a href="https://github.com/BraVRom?tab=repositories">
@@ -96,6 +105,7 @@ and solutions to everyday problems.
   <img src="https://img.shields.io/badge/Windows-0078D4"/>
   <img src="https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=archlinux&logoColor=white"/>
   <img src="https://img.shields.io/badge/VMware-607078?logo=vmware&logoColor=white"/>
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white"/>
 </p>
